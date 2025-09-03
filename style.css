@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>My Digital Portfolio</title>
+
+  <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      margin: 0;
+
+      padding: 0;
+
+      background-color: #f4f4f9;
+
+      color: #333;
+
+    }
+
+    header {
+
+      background-color: #4f46e5;
+
+      color: white;
+
+      padding: 20px;
+
+      text-align: center;
+
+    }
+
+    section {
+
+      padding: 20px;
+
+      max-width: 800px;
+
+      margin: auto;
+
+    }
+
+    h2 {
+
+      color: #4f46e5;
+
+    }
+
+    ul {
+
+      list-style: square;
+
+      padding-left: 20px;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      padding: 15px;
+
+      background-color: #4f46e5;
+
+      color: white;
+
+      margin-top: 30px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>My Digital Portfolio</h1>
+
+  </header>
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>Hello! I am a passionate developer. I like building websites and learning new technologies.</p>
+
+  </section>
+
+  <section id="projects">
+
+    <h2>Projects</h2>
+
+    <ul>
+
+      <li><b>Project One:</b> A simple website about me.</li>
+
+      <li><b>Project Two:</b> A small todo list app.</li>
+
+      <li><b>Project Three:</b> A weather information page.</li>
+
+    </ul>
+
+  </section>
+
+  <section id="contact">
+
+    <h2>Contact</h2>
+
+    <p>Email: myemail@example.com</p>
+
+    <p>Phone: +91 1234567890</p>
+
+  </section>
+
+  <footer>
+
+    <p>© 2025 My Portfolio</p>
+
+  </footer>
+
+</body>
+
+</html>
